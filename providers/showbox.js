@@ -54,7 +54,7 @@ function copyObj(src) {
 
 // ─── TOKEN FETCHER (SECURE) ─────────────────────────────────────────────────────
 // Fetches token from Simple HTTP Server on Android, with layered fallback
-function getFebboxToken() {
+function getFebboxToken() {if (FEBBOX_TOKEN) return Promise.resolve(FEBBOX_TOKEN);
   return fetch(LOCAL_TOKEN_URL)
     .then(function(resp) {
       if (!resp.ok) throw new Error("Local server error: " + resp.status);
