@@ -12,7 +12,7 @@ var TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c";
 
 // SECURE TOKEN: Left empty - automatically fetched from local server (Simple HTTP Server)
 // Do not fill this! Store your token in cookie.txt file on your Android server.
-var FEBBOX_TOKEN = "";
+var FEBBOX_TOKEN ="eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3OTcxMTg3OTAsIm5iZiI6MTc5NzExODc5MCwiZXhwIjoxODI4MjIyODEwLCJkYXRhIjp7InVpZCI6OTQ2MzM2LCJ0b2tlbiI6IjQzNTcyYWYwY2E4YzE3MTg0M2M0MzVlZjkxYzM4ZjAwIn19.6OVpsl-8df2hyXYT86CSzPCX5QBwUI2L3safu1y_oFs"; 
 
 // ─── LOCAL SERVER CONFIGURATION ─────────────────────────────────────────────────
 // Replace this IP with your Android phone's local IP running Simple HTTP Server
