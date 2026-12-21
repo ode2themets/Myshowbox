@@ -249,7 +249,7 @@ function extractFebBoxShare(showboxId, mediaType, seasonNum, episodeNum, uiToken
           if (streamUrl) {
             const normalizedQuality = getQualityFromName(qualityLabel);
             streams.push({
-              name: `Theater [${normalizedQuality}]`,
+              name: `  [${normalizedQuality}]`,
               title: file.file_name,
               url: streamUrl,
               quality: normalizedQuality,
@@ -376,7 +376,8 @@ function getStreams(tmdbId, mediaType = "movie", seasonNum = null, episodeNum = 
           "Unknown": -2
         };
         return (qualityOrder[b.quality] || -2) - (qualityOrder[a.quality] || -2);
-      });
+      });streams = streams.filter(function(s) { return s.quality !== "720p" && s.quality !== "480p" && s.quality !== "360p" && s.quality !== "240p"; });
+
       return streams;
     } catch (error) {
       console.error(`[ShowBox] Scraper execution failure: ${error.message}`);
