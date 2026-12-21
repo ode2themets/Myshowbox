@@ -249,7 +249,7 @@ function extractFebBoxShare(showboxId, mediaType, seasonNum, episodeNum, uiToken
           if (streamUrl) {
             const normalizedQuality = getQualityFromName(qualityLabel);
             streams.push({
-              name: `  [${normalizedQuality}]`,
+              name: `Quality [${normalizedQuality}]`,
               title: file.file_name,
               url: streamUrl,
               quality: normalizedQuality,
